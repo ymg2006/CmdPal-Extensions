@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "ymg2006.hardwaretemp",
+  "title": "HardwareTemp",
+  "shortDescription": "Live CPU, GPU and storage temperatures in your Command Palette Dock.",
+  "description": "HardwareTemp displays live CPU, GPU and storage temperatures in the Microsoft PowerToys Command Palette Dock. Monitor your hardware at a glance, including separate readings for multiple GPUs and drives. The extension requires Windows x64, PowerToys with Command Palette enabled, and its local temperature service with PawnIO.",
+  "author": {
+    "name": "ymg2006",
+    "url": "https://github.com/ymg2006"
+  },
+  "icon": "icon.png",
+  "homepage": "https://github.com/ymg2006/HardwareTemp",
+  "tags": [
+    "hardware",
+    "temperature",
+    "monitoring",
+    "dock"
+  ],
+  "categories": [
+    "utilities-and-tools"
+  ],
+  "installSources": [
+    {
+      "type": "winget",
+      "id": "ymg2006.HardwareTemp"
+    }
+  ]
+}
